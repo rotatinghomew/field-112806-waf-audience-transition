@@ -1,0 +1,5 @@
+{"id":"o1","at":1,"node":"edge-p","route":"handout","audience":"public","ruleVersion":"spring","classification":"clean"}
+{"id":"o2","at":3,"node":"edge-q","route":"handout","audience":"faculty","ruleVersion":"summer","classification":"block"}
+{"id":"o3","at":4,"node":"edge-p","route":"poster","audience":"public","ruleVersion":"summer","classification":"clean"}
+{"id":"o4","at":6,"node":"edge-q","route":"upload","audience":"faculty","ruleVersion":"spring","classification":"inspect-error"}
+{"id":"o5","at":7,"node":"edge-p","route":"open","audience":"public","ruleVersion":"spring","classification":"clean"}

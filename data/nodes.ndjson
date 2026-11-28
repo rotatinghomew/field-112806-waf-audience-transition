@@ -1,0 +1,2 @@
+{"id":"edge-p","hosts":["courses.test","other.test"],"ruleVersion":"spring","cacheNamespace":"shared-campus"}
+{"id":"edge-q","hosts":["courses.test"],"ruleVersion":"spring","cacheNamespace":"shared-campus"}

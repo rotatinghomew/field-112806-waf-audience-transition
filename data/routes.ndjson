@@ -1,0 +1,4 @@
+{"id":"poster","host":"courses.test","path":"/m/week","visibility":"public","origin":"catalog"}
+{"id":"handout","host":"courses.test","path":"/m/week/handout","visibility":"public","origin":"faculty"}
+{"id":"upload","host":"courses.test","path":"/m/upload","visibility":"faculty","origin":"faculty"}
+{"id":"open","host":"other.test","path":"/m/week/handout","visibility":"public","origin":"partner"}

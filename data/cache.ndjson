@@ -1,0 +1,3 @@
+{"id":"page","route":"handout","node":"edge-q","audience":"public","ruleVersion":"spring"}
+{"id":"preview","route":"poster","node":"edge-p","audience":"public","ruleVersion":"spring"}
+{"id":"partner-resource","route":"open","node":"edge-p","audience":"public","ruleVersion":"spring"}

@@ -1,0 +1,6 @@
+{"id":"e1","at":2,"kind":"visibility","subject":"handout","value":"faculty"}
+{"id":"e2","at":3,"kind":"loaded","subject":"edge-p","value":"summer"}
+{"id":"e3","at":4,"kind":"evicted","subject":"page","value":"edge-p"}
+{"id":"e4","at":6,"kind":"load-failed","subject":"edge-q","value":"summer"}
+{"id":"e5","at":8,"kind":"withdraw","subject":"edge-p","value":"spring"}
+{"id":"e6","at":9,"kind":"evicted","subject":"page","value":"edge-q"}

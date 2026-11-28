@@ -1,0 +1,75 @@
+{
+  "routes": {
+    "fields": [
+      "id",
+      "host",
+      "path",
+      "visibility",
+      "origin"
+    ],
+    "references": []
+  },
+  "nodes": {
+    "fields": [
+      "id",
+      "hosts",
+      "ruleVersion",
+      "cacheNamespace"
+    ],
+    "references": []
+  },
+  "observations": {
+    "fields": [
+      "id",
+      "at",
+      "node",
+      "route",
+      "audience",
+      "ruleVersion",
+      "classification"
+    ],
+    "references": [
+      [
+        "route",
+        "routes",
+        false
+      ],
+      [
+        "node",
+        "nodes",
+        false
+      ]
+    ]
+  },
+  "cache": {
+    "fields": [
+      "id",
+      "route",
+      "node",
+      "audience",
+      "ruleVersion"
+    ],
+    "references": [
+      [
+        "route",
+        "routes",
+        false
+      ],
+      [
+        "node",
+        "nodes",
+        false
+      ]
+    ]
+  },
+  "events": {
+    "fields": [
+      "id",
+      "at",
+      "kind",
+      "subject",
+      "value"
+    ],
+    "references": []
+  }
+}
